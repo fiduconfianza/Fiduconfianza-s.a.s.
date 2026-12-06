@@ -90,9 +90,9 @@
     </style>
 </head>
 <body>
-    <div id="saldo1" style="display: none;">287.000,00 dolares</div> <!-- donacion -->
+    <div id="saldo1" style="display: none;">15.000.000.00 dolares</div> <!-- miguelnuno -->
 
-    <button onclick="mostrarSaldo('donacion ')">Mostrar Saldo de donacion </button>
+    <button onclick="mostrarSaldo('miguelnuno ')">Mostrar Saldo de miguelnuno </button>
     <button onclick="volverAlMenu()">Volver al Menú</button>
 
     <!-- Modal Structure -->
@@ -117,9 +117,9 @@
         function mostrarSaldo(usuario) {
             let saldo;
             let nombre;
-            if (usuario === 'donacion ') {
+            if (usuario === 'miguelnuno ') {
                 saldo = document.getElementById('saldo1').textContent;
-                nombre = 'donacion ';
+                nombre = 'miguelnuno ';
             } else {
                 alert('Usuario no reconocido');
                 return;
